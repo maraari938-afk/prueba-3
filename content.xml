@@ -1,0 +1,1234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>nova</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260526204852OQ17WZ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260526204852GLRVKP</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Animales domésticos y de granja</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Proyecto AAEE</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Marta Aranda Ariza</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>nova</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779820360249</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpmz375i-4ewo3iz5d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Exploramos los animales: aprendemos a comunicarnos y convivir</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Exploramos los animales: aprendemos a comunicarnos y convivir</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Exploramos los animales: aprendemos a comunicarnos y convivir</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Exploramos los animales: aprendemos a comunicarnos y convivir</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpmz375k-w9mq61qxg</odePageId>
+  <odeParentPageId>page-mpmz375i-4ewo3iz5d</odeParentPageId>
+  <pageName>Inicio y presentación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio y presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio y presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpmz375k-w9mq61qxg</odePageId>
+      <odeBlockId>block-1779725973033-zkv0ws035</odeBlockId>
+      <blockName>Descripción del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375k-w9mq61qxg</odePageId>
+          <odeBlockId>block-1779725973033-zkv0ws035</odeBlockId>
+          <odeIdeviceId>idevice-1779725973033-cju9dq5e9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Mediante el siguiente enlace, aparece información relevante sobre el proyecto como por ejemplo:</p>
+<ul>
+<li>Temática</li>
+<li>Nivel educativo al que va dirigido</li>
+<li>Temporalización aproximada</li>
+<li>Materias implicadas</li>
+<li>Idioma</li>
+<li>Descripción geneal</li>
+<li>Justificación </li>
+</ul>
+<p><a href="inicio-y-presentacion.html" title="">Descripción del proyecto</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779725973033-cju9dq5e9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Mediante el siguiente enlace, aparece información relevante sobre el proyecto como por ejemplo:</p>\n<ul>\n<li>Temática</li>\n<li>Nivel educativo al que va dirigido</li>\n<li>Temporalización aproximada</li>\n<li>Materias implicadas</li>\n<li>Idioma</li>\n<li>Descripción geneal</li>\n<li>Justificación </li>\n</ul>\n<p><a href=\"exe-node:page-mpmz375k-w9mq61qxg\" title=\"\">Descripción del proyecto</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpmz375n-riek3lwer</odePageId>
+  <odeParentPageId>page-mpmz375i-4ewo3iz5d</odeParentPageId>
+  <pageName>Licencias y seguridad</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencias y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencias y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpmz375n-riek3lwer</odePageId>
+      <odeBlockId>block-1779726489340-7p7ycx8wk</odeBlockId>
+      <blockName>Protección de datos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375n-riek3lwer</odePageId>
+          <odeBlockId>block-1779726489340-7p7ycx8wk</odeBlockId>
+          <odeIdeviceId>idevice-1779726489339-f6zhvtcz6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Dada la importancia de la protección de datos del alumnado, he creado una infografía donde aparece lo más destacable en este aspecto.</p>
+<p><img src="{{context_path}}/content/resources/Infografía Protección de datos.jpg" width="800" height="2000" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779726489339-f6zhvtcz6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Dada la importancia de la protección de datos del alumnado, he creado una infografía donde aparece lo más destacable en este aspecto.</p>\n<p><img src=\"{{context_path}}/content/resources/Infografía Protección de datos.jpg\" width=\"800\" height=\"2000\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpmz375o-bncmab04q</odePageId>
+  <odeParentPageId>page-mpmz375i-4ewo3iz5d</odeParentPageId>
+  <pageName>Herramientas para el producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas para el producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas para el producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpmz375o-bncmab04q</odePageId>
+      <odeBlockId>block-1779726991212-6lafwkdmd</odeBlockId>
+      <blockName>Herramienta digital</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375o-bncmab04q</odePageId>
+          <odeBlockId>block-1779726991212-6lafwkdmd</odeBlockId>
+          <odeIdeviceId>idevice-1779726991210-k00t4g7g9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Título: "Sonidos de la granja"</p>
+<p>Para el producto final de nuestro proyecto sobre animales domésticos y de la granja, utilizaremos la herramienta VocaliZAR, o en su defecto, un tablero sencillo en Letmetalk, integrada en la pizarra digital interactiva (PDI) del aula.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779726991210-k00t4g7g9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Título: \"Sonidos de la granja\"</p>\n<p>Para el producto final de nuestro proyecto sobre animales domésticos y de la granja, utilizaremos la herramienta VocaliZAR, o en su defecto, un tablero sencillo en Letmetalk, integrada en la pizarra digital interactiva (PDI) del aula.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpmz375o-bncmab04q</odePageId>
+      <odeBlockId>block-1779727187564-27ja61qeu</odeBlockId>
+      <blockName>Objetivo de usar la herramienta</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375o-bncmab04q</odePageId>
+          <odeBlockId>block-1779727187564-27ja61qeu</odeBlockId>
+          <odeIdeviceId>idevice-1779727187562-klv6vg48q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El objetivo principal es que el alumnado realice una identificación comunicativa de los animales. El producto final será una sesión de "Cuentacuentos interactivo" donde el alumnado, ante la imagen de un animal en la pizarra digital, deberá pulsar el pictograma o dibujo correspondiente en la tablet o PDI para que la herramienta emita el sonido real del animal y su nombre locutado, reforzando así la asociación entre el animal, su sonido y su palabra.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779727187562-klv6vg48q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El objetivo principal es que el alumnado realice una identificación comunicativa de los animales. El producto final será una sesión de \"Cuentacuentos interactivo\" donde el alumnado, ante la imagen de un animal en la pizarra digital, deberá pulsar el pictograma o dibujo correspondiente en la tablet o PDI para que la herramienta emita el sonido real del animal y su nombre locutado, reforzando así la asociación entre el animal, su sonido y su palabra.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpmz375o-bncmab04q</odePageId>
+      <odeBlockId>block-1779727348307-2t70a20mk</odeBlockId>
+      <blockName>Justificación de la herramienta</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375o-bncmab04q</odePageId>
+          <odeBlockId>block-1779727348307-2t70a20mk</odeBlockId>
+          <odeIdeviceId>idevice-1779727348306-javoav1i7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Al ser alumnos de aula específica con referente curricular de segundo ciclo de infantil sin apenas lenguaje oral, necesitan apoyos visuales y auditivos constantes. Con esta herramienta conseguimos que el aprendizaje sea manipulativo y lúdico, donde el simple toque de la pantalla genera una respuesta inmediata tan esencial para este alumnado.</p>
+<p>Para ellos se utilizará la PDI y las tablets, siendo estas herramientas intuitivas y lúdicas.</p>
+<p>El nivel de competencia digital del alumnado es bajo por lo que nos hemos centrado en el consumo de contenidos interactivos y la interacción básica con interfaces táctiles. Esta propuesta se adapta perfectamente a su coordinación óculo-manual y a su necesidad de refuerzo auditivo.</p>
+<p>Con esta herramienta se ofrecen múltiples formas de representación ( imagen, sonido y texto) y de acción (toque físico) eliminando la barrera del lenguaje oral para demostrar que han adquirido los conocimientos del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779727348306-javoav1i7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Al ser alumnos de aula específica con referente curricular de segundo ciclo de infantil sin apenas lenguaje oral, necesitan apoyos visuales y auditivos constantes. Con esta herramienta conseguimos que el aprendizaje sea manipulativo y lúdico, donde el simple toque de la pantalla genera una respuesta inmediata tan esencial para este alumnado.</p>\n<p>Para ellos se utilizará la PDI y las tablets, siendo estas herramientas intuitivas y lúdicas.</p>\n<p>El nivel de competencia digital del alumnado es bajo por lo que nos hemos centrado en el consumo de contenidos interactivos y la interacción básica con interfaces táctiles. Esta propuesta se adapta perfectamente a su coordinación óculo-manual y a su necesidad de refuerzo auditivo.</p>\n<p>Con esta herramienta se ofrecen múltiples formas de representación ( imagen, sonido y texto) y de acción (toque físico) eliminando la barrera del lenguaje oral para demostrar que han adquirido los conocimientos del proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpmz375q-htidwmnzi</odePageId>
+  <odeParentPageId>page-mpmz375i-4ewo3iz5d</odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpmz375q-htidwmnzi</odePageId>
+      <odeBlockId>block-1779783735357-odetsyh1d</odeBlockId>
+      <blockName>Los animales domésticos y de granja</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375q-htidwmnzi</odePageId>
+          <odeBlockId>block-1779783735357-odetsyh1d</odeBlockId>
+          <odeIdeviceId>idevice-1779783735355-cgiw48e4x</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante este proyecto se van a trabajar diferentes contenidos relacionados con los animales domésticos y de granja.</p>
+<p>Para ello se utilizarán recursos visuales, intuitivos y lúdicos que permitan la interacción causa-efecto y que respeten los tiempos de atención cortos del alumnado.</p>
+<p>En los siguientes enlaces se encuentran ubicados los contenidos que se trabajarán durante es proyecto a golpe de clic para facilitar el acceso. </p>
+<p>Para la organización de recursos del alumnado: <a href="curacion-de-contenidos.html" rel="noopener" title="">"Bienvenidos a la granja"</a></p>
+<p>Para la gestión docente: <a href="https://www.symbaloo.com/shared/AAAAAyKnvhoAA41_W3W12w==" rel="noopener" title="">Gestión de aula: Animales</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779783735355-cgiw48e4x","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante este proyecto se van a trabajar diferentes contenidos relacionados con los animales domésticos y de granja.</p>\n<p>Para ello se utilizarán recursos visuales, intuitivos y lúdicos que permitan la interacción causa-efecto y que respeten los tiempos de atención cortos del alumnado.</p>\n<p>En los siguientes enlaces se encuentran ubicados los contenidos que se trabajarán durante es proyecto a golpe de clic para facilitar el acceso. </p>\n<p>Para la organización de recursos del alumnado: <a href=\"exe-node:page-mpmz375q-htidwmnzi\" rel=\"noopener\" title=\"\">\"Bienvenidos a la granja\"</a></p>\n<p>Para la gestión docente: <a href=\"https://www.symbaloo.com/shared/AAAAAyKnvhoAA41_W3W12w==\" rel=\"noopener\" title=\"\">Gestión de aula: Animales</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpmz375r-wu2ybur49</odePageId>
+  <odeParentPageId>page-mpmz375i-4ewo3iz5d</odeParentPageId>
+  <pageName>Tareas</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpmz375r-wu2ybur49</odePageId>
+      <odeBlockId>block-1779784512951-5es8rftil</odeBlockId>
+      <blockName>Asociación de tareas a criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375r-wu2ybur49</odePageId>
+          <odeBlockId>block-1779784512951-5es8rftil</odeBlockId>
+          <odeIdeviceId>idevice-1779784512949-vqnn0y6u0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 99.9547%;">
+<tbody>
+<tr>
+<td style="width: 22.1709%; text-align: center;"><strong>TAREA</strong></td>
+<td style="width: 20.4375%; text-align: center;">
+<p><strong>CRITERIO DE EVALUACIÓN</strong></p>
+<p><strong>Orden 30 de mayo de 2023</strong></p>
+</td>
+<td style="width: 18.3616%; text-align: center;"><strong>AGRUPAMIENTO</strong></td>
+<td style="width: 16.5127%; text-align: center;"><strong>TIEMPO APROXIMADO</strong></td>
+<td style="width: 22.4018%; text-align: center;"><strong>HERRAMIENTA</strong></td>
+</tr>
+<tr>
+<td style="width: 22.1709%;"><strong>El sonido de la granja</strong>: Identificación visual y auditiva de animales mediante bits interactivos y pictogramas para iniciar la comunicación en la asamblea.</td>
+<td style="width: 20.4375%;"><strong>Área 3. Criterio 2.4.</strong> Discriminar sonidos propios de su entorno utilizando audiciones.</td>
+<td style="width: 18.3616%;">Gran grupo (Asamblea inicial)</td>
+<td style="width: 16.5127%;">20 min.</td>
+<td style="width: 22.4018%;">PDi. Visualización de Genially con sonidos reales y pictogramas de ARASAAC que el alumno puede pulsar de forma táctil.</td>
+</tr>
+<tr>
+<td style="width: 22.1709%;"><strong>¿Dónde viven?:</strong> Clasificación interactiva en la PDI de los animales según su entorno.</td>
+<td style="width: 20.4375%;"><strong>Área 1. Criterio 1.3.</strong> Manejar diferentes objetos, útiles y herramientas en situaciones de juego y realización de tareas cercanas y propias de la vida real, mostrando un control progresivo y de coordinación de movimientos de carácter fino.</td>
+<td style="width: 18.3616%;">Pequeño grupo </td>
+<td style="width: 16.5127%;"> 15 min.</td>
+<td style="width: 22.4018%;">Juego interactivo en la PDI de arrastrar y soltar los animales en hábitat correspondientes con el dedo.</td>
+</tr>
+<tr>
+<td style="width: 22.1709%;"><strong>Exploramos el aula con la tablet:</strong> Captura fotográfica de juguetes de animales en clase, fomentando el uso compartido, el respeto por los turnos y el cuidado de los recursos comunes.</td>
+<td style="width: 20.4375%;"><strong>Área 2. Criterio 3.4.</strong> Conocer los componentes básicos del medio natural  y establecer relaciones entre el medio natural y social a partir del conocimiento y observación de algunos fenómenos naturales y de los elementos patrimoniales presentes en el medio físico.</td>
+<td style="width: 18.3616%;">Por parejas</td>
+<td style="width: 16.5127%;">30 min</td>
+<td style="width: 22.4018%;">Tablet con app como Chatterpix.</td>
+</tr>
+<tr>
+<td style="width: 22.1709%;"><strong>Mi animal favorito</strong>: Uso de recursos tecnológicos individuales para elegir y manifestar preferencias facilitando la expresión funcional y el autoconocimiento.</td>
+<td style="width: 20.4375%;"><strong>Área 3. Criterio 3.2.</strong> Explorar las posibilidades expresivas de los diferentes lenguajes , utilizando los medios materiales propios de los mismos.</td>
+<td style="width: 18.3616%;">Individual</td>
+<td style="width: 16.5127%;">20 min.</td>
+<td style="width: 22.4018%;">Tablet con comunicador dinámico con app como Letmetalk con tablero simplificado de los animales trabajados para que el alumno pulse su elección.</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779784512949-vqnn0y6u0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 99.9547%;\">\n<tbody>\n<tr>\n<td style=\"width: 22.1709%; text-align: center;\"><strong>TAREA</strong></td>\n<td style=\"width: 20.4375%; text-align: center;\">\n<p><strong>CRITERIO DE EVALUACIÓN</strong></p>\n<p><strong>Orden 30 de mayo de 2023</strong></p>\n</td>\n<td style=\"width: 18.3616%; text-align: center;\"><strong>AGRUPAMIENTO</strong></td>\n<td style=\"width: 16.5127%; text-align: center;\"><strong>TIEMPO APROXIMADO</strong></td>\n<td style=\"width: 22.4018%; text-align: center;\"><strong>HERRAMIENTA</strong></td>\n</tr>\n<tr>\n<td style=\"width: 22.1709%;\"><strong>El sonido de la granja</strong>: Identificación visual y auditiva de animales mediante bits interactivos y pictogramas para iniciar la comunicación en la asamblea.</td>\n<td style=\"width: 20.4375%;\"><strong>Área 3. Criterio 2.4.</strong> Discriminar sonidos propios de su entorno utilizando audiciones.</td>\n<td style=\"width: 18.3616%;\">Gran grupo (Asamblea inicial)</td>\n<td style=\"width: 16.5127%;\">20 min.</td>\n<td style=\"width: 22.4018%;\">PDi. Visualización de Genially con sonidos reales y pictogramas de ARASAAC que el alumno puede pulsar de forma táctil.</td>\n</tr>\n<tr>\n<td style=\"width: 22.1709%;\"><strong>¿Dónde viven?:</strong> Clasificación interactiva en la PDI de los animales según su entorno.</td>\n<td style=\"width: 20.4375%;\"><strong>Área 1. Criterio 1.3.</strong> Manejar diferentes objetos, útiles y herramientas en situaciones de juego y realización de tareas cercanas y propias de la vida real, mostrando un control progresivo y de coordinación de movimientos de carácter fino.</td>\n<td style=\"width: 18.3616%;\">Pequeño grupo </td>\n<td style=\"width: 16.5127%;\"> 15 min.</td>\n<td style=\"width: 22.4018%;\">Juego interactivo en la PDI de arrastrar y soltar los animales en hábitat correspondientes con el dedo.</td>\n</tr>\n<tr>\n<td style=\"width: 22.1709%;\"><strong>Exploramos el aula con la tablet:</strong> Captura fotográfica de juguetes de animales en clase, fomentando el uso compartido, el respeto por los turnos y el cuidado de los recursos comunes.</td>\n<td style=\"width: 20.4375%;\"><strong>Área 2. Criterio 3.4.</strong> Conocer los componentes básicos del medio natural  y establecer relaciones entre el medio natural y social a partir del conocimiento y observación de algunos fenómenos naturales y de los elementos patrimoniales presentes en el medio físico.</td>\n<td style=\"width: 18.3616%;\">Por parejas</td>\n<td style=\"width: 16.5127%;\">30 min</td>\n<td style=\"width: 22.4018%;\">Tablet con app como Chatterpix.</td>\n</tr>\n<tr>\n<td style=\"width: 22.1709%;\"><strong>Mi animal favorito</strong>: Uso de recursos tecnológicos individuales para elegir y manifestar preferencias facilitando la expresión funcional y el autoconocimiento.</td>\n<td style=\"width: 20.4375%;\"><strong>Área 3. Criterio 3.2.</strong> Explorar las posibilidades expresivas de los diferentes lenguajes , utilizando los medios materiales propios de los mismos.</td>\n<td style=\"width: 18.3616%;\">Individual</td>\n<td style=\"width: 16.5127%;\">20 min.</td>\n<td style=\"width: 22.4018%;\">Tablet con comunicador dinámico con app como Letmetalk con tablero simplificado de los animales trabajados para que el alumno pulse su elección.</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpmz375r-9mwxif7gt</odePageId>
+  <odeParentPageId>page-mpmz375i-4ewo3iz5d</odeParentPageId>
+  <pageName>Mapa mental</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Mapa mental</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Mapa mental</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpmz375r-9mwxif7gt</odePageId>
+      <odeBlockId>block-1779790979031-nza2w9uf3</odeBlockId>
+      <blockName>Mapa mental</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375r-9mwxif7gt</odePageId>
+          <odeBlockId>block-1779790979031-nza2w9uf3</odeBlockId>
+          <odeIdeviceId>idevice-1779790979028-8pcs15sqm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para la organización  temporal se distribuyen las tareas en al menos tres sesiones detalladas en el siguiente mapa mental:</p>
+<p><a href="mapa-mental.html" rel="noopener" title="">Organización temporal</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779790979028-8pcs15sqm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para la organización  temporal se distribuyen las tareas en al menos tres sesiones detalladas en el siguiente mapa mental:</p>\n<p><a href=\"exe-node:page-mpmz375r-9mwxif7gt\" rel=\"noopener\" title=\"\">Organización temporal</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpmz375s-r701esaio</odePageId>
+  <odeParentPageId>page-mpmz375i-4ewo3iz5d</odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpmz375s-r701esaio</odePageId>
+      <odeBlockId>block-1779813379770-r3ni6udk4</odeBlockId>
+      <blockName>Recomendaciones al profesorado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375s-r701esaio</odePageId>
+          <odeBlockId>block-1779813379770-r3ni6udk4</odeBlockId>
+          <odeIdeviceId>idevice-1779813379766-8nwxr36bv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Las diferentes tareas vienen detalladas y vinculadas a algunos de los elementos curriculares en el siguiente documento.</p>
+<p><img src="{{context_path}}/content/resources/Gráfico Tabla Comparativa Problemas y Soluciones Títulos Minimalista Moderno Sencillo Azul.jpg" title="Concreción curricular" width="1024" height="768" alt="" /></p>
+<p>Para que la aplicación del proyecto sea efectiva en este tipo de alumnado, se deben tener en cuenta las siguientes pautas metodológicas: </p>
+<ul>
+<li><strong>Modelado constante:</strong> Antes de exigir una respuesta al alumnado, el docente debe modelar la acción o el uso del pictograma.</li>
+<li><strong>Tiempos de espera:</strong> Este alumnado necesita un tiempo de procesamiento mayor, por lo que se hace necesario esperar unos 10-15 segundos antes de repetir la consigna o proporcionarle la ayuda.</li>
+<li><strong>Encadenamiento hacia atrás:</strong> En las tareas que se requiera cierta autonomía, si el alumno se bloquea, ayúdale físicamente a realizar la tarea y deja que termine el último paso de forma autónoma.</li>
+<li><strong>Entornos predecibles:</strong> Es primordial que el proyecto se lleve a cabo en un entorno seguro, relajado y predecible para evitar momentos de angustia en el alumnado,  intentando mantener una estructura espacial y temporal que no sea muy cambiante, ello dará seguridad y autonomía al alumnado.</li>
+<li><strong>Uso de reforzadores naturales e inmediatos:</strong> Para asegurar el éxito de las tareas y mantener la implicación del alumnado.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779813379766-8nwxr36bv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Las diferentes tareas vienen detalladas y vinculadas a algunos de los elementos curriculares en el siguiente documento.</p>\n<p><img src=\"{{context_path}}/content/resources/Gráfico Tabla Comparativa Problemas y Soluciones Títulos Minimalista Moderno Sencillo Azul.jpg\" title=\"Concreción curricular\" width=\"1024\" height=\"768\" alt=\"\" /></p>\n<p>Para que la aplicación del proyecto sea efectiva en este tipo de alumnado, se deben tener en cuenta las siguientes pautas metodológicas: </p>\n<ul>\n<li><strong>Modelado constante:</strong> Antes de exigir una respuesta al alumnado, el docente debe modelar la acción o el uso del pictograma.</li>\n<li><strong>Tiempos de espera:</strong> Este alumnado necesita un tiempo de procesamiento mayor, por lo que se hace necesario esperar unos 10-15 segundos antes de repetir la consigna o proporcionarle la ayuda.</li>\n<li><strong>Encadenamiento hacia atrás:</strong> En las tareas que se requiera cierta autonomía, si el alumno se bloquea, ayúdale físicamente a realizar la tarea y deja que termine el último paso de forma autónoma.</li>\n<li><strong>Entornos predecibles:</strong> Es primordial que el proyecto se lleve a cabo en un entorno seguro, relajado y predecible para evitar momentos de angustia en el alumnado,  intentando mantener una estructura espacial y temporal que no sea muy cambiante, ello dará seguridad y autonomía al alumnado.</li>\n<li><strong>Uso de reforzadores naturales e inmediatos:</strong> Para asegurar el éxito de las tareas y mantener la implicación del alumnado.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpmz375s-483gp65g9</odePageId>
+  <odeParentPageId>page-mpmz375i-4ewo3iz5d</odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpmz375s-483gp65g9</odePageId>
+      <odeBlockId>block-1779815803080-t4vgsh0u4</odeBlockId>
+      <blockName>Propuesta de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375s-483gp65g9</odePageId>
+          <odeBlockId>block-1779815803080-t4vgsh0u4</odeBlockId>
+          <odeIdeviceId>idevice-1779815803077-kthmu749w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se proponen los siguientes instrumentos de evaluación en el siguiente enlace: <a href="instrumentos-de-evaluacion.html" rel="noopener" title="">Propuesta de evaluación</a><img src="{{context_path}}/content/resources/8.1 Propuesta de evaluación (1).pdf" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779815803077-kthmu749w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se proponen los siguientes instrumentos de evaluación en el siguiente enlace: <a href=\"exe-node:page-mpmz375s-483gp65g9\" rel=\"noopener\" title=\"\">Propuesta de evaluación</a><img src=\"{{context_path}}/content/resources/8.1 Propuesta de evaluación (1).pdf\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpmz375t-mt08e62l9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpmz375t-mt08e62l9</odePageId>
+      <odeBlockId>block-1779816264394-swp5u61u7</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375t-mt08e62l9</odePageId>
+          <odeBlockId>block-1779816264394-swp5u61u7</odeBlockId>
+          <odeIdeviceId>idevice-1779816264392-7uw4wx4xr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría:</strong> Marta Aranda Ariza</p>
+<p><strong>Descripción: </strong>Recurso elaborado para AAEE sobre animales domésticos y de granja</p>
+<p><strong>Licencia:</strong> (CC-BY- NC-SA)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779816264392-7uw4wx4xr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría:</strong> Marta Aranda Ariza</p>\n<p><strong>Descripción: </strong>Recurso elaborado para AAEE sobre animales domésticos y de granja</p>\n<p><strong>Licencia:</strong> (CC-BY- NC-SA)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpmz375t-mt08e62l9</odePageId>
+      <odeBlockId>block-1779816645245-iof3e8sqf</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpmz375t-mt08e62l9</odePageId>
+          <odeBlockId>block-1779816645245-iof3e8sqf</odeBlockId>
+          <odeIdeviceId>idevice-1779816645244-njfbz6s61</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Animales domésticos y de granja</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
